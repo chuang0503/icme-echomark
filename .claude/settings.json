@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\": {\"hookEventName\": \"SessionStart\", \"additionalContext\": \"ENVIRONMENT REMINDER: Always run Python and training commands using the echomark conda environment. Use: conda run -n echomark python <script> OR activate with: conda activate echomark. Never run python, torchrun, or pip directly without this environment.\"}}'",
+            "statusMessage": "Loading echomark environment reminder..."
+          }
+        ]
+      }
+    ]
+  }
+}

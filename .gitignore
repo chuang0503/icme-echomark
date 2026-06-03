@@ -1,0 +1,63 @@
+# ─── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ─── Virtualenvs / conda ────────────────────────────────
+.venv/
+venv/
+env/
+.env
+
+# ─── IDE / editor ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Claude Code local overrides ────────────────────────
+.claude/settings.local.json
+
+# ─── ML artifacts ───────────────────────────────────────
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+training.log
+*.log
+
+# ─── Notebooks and reports ──────────────────────────────
+*.ipynb
+*_report.html
+
+# ─── Generated lhotse manifests ─────────────────────────
+train/data/
+
+# ─── Bulk datasets (keep small txt manifests under data/) ─
+data/*
+!data/rir_list_corrected
+!data/noise_list
+!data/BUT_RIR_list.txt
+!data/.gitkeep
+
+# ─── Archive formats ────────────────────────────────────
+*.tar.gz
+*.tgz
+*.zip
+*.npy
+*.npz
+*.mat

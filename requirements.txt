@@ -1,0 +1,19 @@
+# Environment: echomark (Python 3.12, CUDA 12.9, RTX 5090)
+# Install PyTorch first:
+#   pip install torch==2.11.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu129
+# Then install the rest:
+#   pip install -r requirements.txt
+
+torch==2.11.0+cu129
+torchaudio==2.11.0+cu129
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.13.1
+speechbrain==1.1.0
+acoustics==0.2.6
+lhotse==1.33.0
+icecream==2.2.0
+tqdm==4.67.3
+scikit-learn==1.9.0
+matplotlib==3.10.9
+pandas==3.0.3
